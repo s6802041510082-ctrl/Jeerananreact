@@ -1,23 +1,16 @@
-import logo from './logo.svg';
-import './App.css';
+import Header from "./component/Header";
+import {Footer} from "./component/Footer";
+import Student from "./component/Student";
 
 function App() {
+  const std1 = {name: 'Jeeranan Thaoun', id:'6802041510082', section:'TCT' };
+ 
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Header />
+      <Student stdInfo={std1} />
+      <Footer />
     </div>
   );
 }
